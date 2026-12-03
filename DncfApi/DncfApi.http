@@ -1,0 +1,6 @@
+@DncfApi_HostAddress = http://localhost:5208
+
+GET {{DncfApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
